@@ -1,0 +1,34 @@
+@startuml
+start
+
+:Deschiderea aplicatiei;
+:Introducerea emailului si parolei;
+
+while (Datele sunt incorecte?) is (Da)
+
+:Afisarea mesajului de eroare;
+:Introducerea repetata a datelor;
+
+endwhile (Nu)
+
+:Accesarea sectiunii Rapoarte;
+:Selectarea saptamanii;
+:Verificarea tranzactiilor;
+
+if (Exista tranzactii?) then (Da)
+
+:Calcularea veniturilor;
+:Calcularea cheltuielilor;
+:Calcularea diferentei;
+:Generarea raportului;
+:Afisarea raportului;
+
+else (Nu)
+
+:Afisarea mesajului
+Nu exista date;
+
+endif
+stop
+
+@enduml

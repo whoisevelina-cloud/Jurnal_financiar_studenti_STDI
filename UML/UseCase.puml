@@ -1,0 +1,28 @@
+@startuml
+left to right direction
+actor Student
+actor Administrator as Admin
+rectangle "Jurnal financiar pentru studenti" {
+  usecase "Creare cont" as UC1
+  usecase "Autentificare" as UC2
+  usecase "Adaugare venituri" as UC3
+  usecase "Adaugare cheltuieli" as UC4
+  usecase "Verificare sold" as UC5
+  usecase "Consultare istoric" as UC6
+  usecase "Generare raport saptamanal" as UC7
+  usecase "Vizualizare grafice" as UC8
+  usecase "Gestionare conturi" as UC9
+  usecase "Intretinere sistem" as UC10
+}
+Student -- UC1
+Student -- UC2
+Student -- UC3
+Student -- UC4
+Student -- UC5
+Student -- UC6
+Student -- UC7
+Student -- UC8
+Admin -- UC2
+Admin -- UC9
+Admin -- UC10
+@enduml
